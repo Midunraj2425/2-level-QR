@@ -10,10 +10,3 @@ authorized_faces/
 qr_data_store.pkl
 face_encodings.pkl
 qr_*.png
-
-# OS / IDE
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
